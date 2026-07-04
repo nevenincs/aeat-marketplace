@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "aeat": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "aeat-cli[agent]==0.1.1",
+        "aeat-mcp"
+      ],
+      "env": {
+        "AEAT_MCP_PERSONA": "${user_config.persona}"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "neve",
+  "description": "Neve plugin marketplace \u2014 Claude plugins including the aeat Spanish-tax assistant.",
+  "owner": {
+    "name": "AEAT tax assistant project"
+  },
+  "plugins": [
+    {
+      "name": "aeat",
+      "source": "./plugins/aeat"
+    }
+  ]
+}

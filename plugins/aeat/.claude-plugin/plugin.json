@@ -1,0 +1,29 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "aeat",
+  "displayName": "AEAT Spanish tax assistant",
+  "description": "Operate the aeat Spanish-tax CLI: grounded search over the bundled BOE/AEAT legal corpus, situation-keyed guided workflows, and gated execution that never files to AEAT.",
+  "version": "0.1.1",
+  "author": {
+    "name": "AEAT tax assistant project"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "tax",
+    "aeat",
+    "spain",
+    "irpf",
+    "iva",
+    "modelo"
+  ],
+  "defaultEnabled": false,
+  "userConfig": {
+    "persona": {
+      "type": "string",
+      "title": "Persona",
+      "description": "The harness persona scoping the tool surface; leave blank for the full surface. The aeat-mcp server validates the value and refuses an unknown persona.",
+      "default": "",
+      "required": false
+    }
+  }
+}
